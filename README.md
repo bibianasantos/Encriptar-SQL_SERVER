@@ -1,0 +1,2 @@
+# Encriptar-SQL_SERVER
+ENCRYPTAR BD
